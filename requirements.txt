@@ -1,0 +1,2 @@
+gradio>=5.0.0
+gradio-instant-deploy>=1.0.0
